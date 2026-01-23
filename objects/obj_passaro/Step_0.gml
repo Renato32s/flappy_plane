@@ -7,3 +7,12 @@ if (global.perdeu)
 	image_angle += 3;
 	hspeed = -3;
 }
+else //eu ainda não perdi
+{
+	//checo se bati no ceu ou na agua
+	if (y >= 352 || y <= 0)
+	{
+		//perdendo
+		_perdeu();
+	}
+}
