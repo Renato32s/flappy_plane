@@ -1,0 +1,1 @@
+/// @description controla o objeto

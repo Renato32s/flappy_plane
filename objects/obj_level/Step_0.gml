@@ -3,7 +3,7 @@
 //se eu ainda não perdi
 if (!global.perdeu)
 {
-	global.pontos += .01 //ganho pontos
+	global.pontos += .1 //ganho pontos
 	
 	
 	//só ganho level se ainda não tô no level 9
@@ -14,6 +14,11 @@ if (!global.perdeu)
 		if (global.pontos >= global.lista_pontos[global.level -1])
 		{
 			global.level++;
+			
+			//aumentando a velocidade do backgroundo
+			layer_hspeed("bg_arvores", -global.level);
+			layer_hspeed("bg_rflx_arvores", -global.level);
+			layer_hspeed("bg_rflx_02", -global.level * 2);
 		}
 	}
 }

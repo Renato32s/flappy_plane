@@ -11,13 +11,21 @@ global.level = 1;
 //variável lista de pontos para subir de level
 global.lista_pontos = [100, 250, 500, 800, 1200, 1800, 2500, 3500, 5000];
 
-#endregion
+//variável de coletáveis
+global.coletaveis = 0;
 
+//variável de destino
+global.destino = rm_gameplay;
+
+//variável de controle da transição
+global.on_transition = false;
+
+#endregion
 
 #region funções
 
 //função perdeu
-function _perdeu() 
+function perdendo()
 {
 	//só perco se eu ainda não perdi
 	if (global.perdeu) exit;
@@ -33,13 +41,39 @@ function _perdeu()
 
 	//iniciando o alarme para reiniciar o game
 	alarm[0] = 60;
+	
+	//passando o meu destino
+	global.destino = rm_inicio;
+
+	
+	//criando a transição para voltar pra tela inicial
+	transition(0, 0, "sq_transition", sq_transition_01);
 }
 
 //função de criar objetos
-function _criando(_x, _y, _layer, _objeto)
+function criando(_x, _y, _layer, _objeto)
 {
 	//creando o objeto
 	instance_create_layer(_x, _y, _layer, _objeto);
+}
+
+//função de criar sequencias
+function transition(_x, _y, _layer, _sequence)
+{
+	layer_sequence_create(_layer, _x, _y, _sequence);
+}
+
+//função de mudar de room
+function muda_room()
+{
+	global.on_transition = true;
+	room_goto(global.destino);
+}
+
+//função para finalizar a transição
+function end_transition()
+{
+	global.on_transition = false;
 }
 
 #endregion

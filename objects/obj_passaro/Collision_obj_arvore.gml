@@ -2,4 +2,4 @@
 
 
 //perdendo
-_perdeu();
+perdendo();

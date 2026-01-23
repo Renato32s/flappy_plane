@@ -15,5 +15,10 @@ var _meio_tela = window_get_width() / 2;
 //desenhando o level
 draw_sprite_ext(spr_level, global.level, _meio_tela, 30, 1.7, 1.7, 0, c_white, 1);
 
+//desenhando a quantidade de coletáveis
+draw_text(76, 61, ": " + string(global.coletaveis));
+//desenhando o icone do coletável
+draw_sprite_ext(spr_icone_coletavel, 1, 45, 80, 1.9, 1.9, 0, c_white, 1);
+
 //resetando a fonte
 draw_set_font(-1)

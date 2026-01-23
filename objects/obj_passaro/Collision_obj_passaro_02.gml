@@ -1,4 +1,4 @@
 /// @description colisão com o inimigo
 
-//perdeu
-_perdeu();
+//perdendo
+perdendo();

@@ -13,6 +13,6 @@ else //eu ainda não perdi
 	if (y >= 352 || y <= 0)
 	{
 		//perdendo
-		_perdeu();
+		perdendo();
 	}
 }

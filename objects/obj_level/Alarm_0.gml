@@ -15,7 +15,7 @@ var _i = random_range(3, 5);
 
 
 //cria uma arvore randomicamente
-_criando(_x, _y, _layer, _objeto);
+criando(_x, _y, _layer, _objeto);
 
-//reiniciando o alarme com valores diferentes
+//reiniciando o alarme[0]
 alarm[0] = _fps * _i;

@@ -7,7 +7,7 @@ var _layer	= "inst_inimigos";
 var _objeto	= obj_passaro_02;
 
 //criando o inimigo
-_criando(_x, _y, _layer, _objeto);
+criando(_x, _y, _layer, _objeto);
 
 //variável temporária do fps
 var _fps = game_get_speed(gamespeed_fps);

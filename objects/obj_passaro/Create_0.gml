@@ -5,11 +5,11 @@ vel_x - horizontal(eixo_x)
 vel_v - vertical(eixo_y)
 */
 vel_h = 0;
-vel_v = 5;
+vel_v = 4;
 
 //passando o valor de 0.2 para variável
 //built-in gravity do passaro
-gravity = .2;
+gravity = .1;
 
 //parando a animação do passaro
 image_speed = 0;
