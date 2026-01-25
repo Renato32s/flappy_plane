@@ -13,3 +13,7 @@ gravity = .1;
 
 //parando a animação do passaro
 image_speed = 0;
+
+
+//definindo a sprite do player
+sprite_index = global.sprite_player;

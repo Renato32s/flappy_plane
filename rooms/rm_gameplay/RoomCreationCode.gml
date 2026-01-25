@@ -6,3 +6,9 @@ var _sequence = sq_transition_02;
 
 //criando a transição
 transition(_x, _y, _layer, _sequence);
+
+//tocando o som
+som_toca(snd_musica_gameplay, 1, 1, true);
+
+//verificando se tenho efeitos
+effect_on();

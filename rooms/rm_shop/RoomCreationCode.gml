@@ -9,3 +9,6 @@ if (global.on_transition)
 	//criando a transição
 	transition(_x, _y, _layer, _sequence);
 }
+
+//verificando se tenho efeitos
+effect_on();

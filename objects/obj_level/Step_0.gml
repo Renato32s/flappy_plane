@@ -15,6 +15,9 @@ if (!global.perdeu)
 		{
 			global.level++;
 			
+			//tocando som quando ganha level
+			som_toca(snd_level_up, 0, 0, false);
+			
 			//aumentando a velocidade do backgroundo
 			layer_hspeed("bg_arvores", -global.level);
 			layer_hspeed("bg_rflx_arvores", -global.level);

@@ -9,3 +9,9 @@ if (global.on_transition)
 	//criando a transição
 	transition(_x, _y, _layer, _sequence);
 }
+
+//tocando o som quando entra na room
+som_toca(snd_musica_inicio, 1, 1, true);
+
+//verificando se tenho efeitos
+effect_on();

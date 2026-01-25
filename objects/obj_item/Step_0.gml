@@ -1,8 +1,7 @@
 /// @description controla o objeto
 
-//verificaando se estou bloqueado
-if(!avaliable)
+//se eu estou selecionado, tenho animação
+if (global.sprite_player == sprite)
 {
-	//paro a velocidade da sprite animation
-	image_speed = 0;
+	image_speed = 1;
 }

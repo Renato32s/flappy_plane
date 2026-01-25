@@ -1,3 +1,7 @@
+//ativando o debug overlay
+//show_debug_overlay(true);
+
+
 #region variáveis globais
 //variável pra saber se o player perdeu
 global.perdeu = false;
@@ -19,6 +23,15 @@ global.destino = rm_gameplay;
 
 //variável de controle da transição
 global.on_transition = false;
+
+//variável para saber qual item está bloqueado
+global.itens_bloqueados = [false, true, true];
+
+//definindo a sprite do player
+global.sprite_player = spr_passaro_01;
+
+//ativando ou desativando os efeitos
+global.fx_enabler = true;
 
 #endregion
 
@@ -74,6 +87,30 @@ function muda_room()
 function end_transition()
 {
 	global.on_transition = false;
+}
+
+//função para tocar sons
+function som_toca(_sound, _priority, _repeat, _stop)
+{
+	//só de deve parar os sons se for verdadeiro
+	if (_stop)
+	{
+		//parando todos os sons antes de tocar outro
+		audio_stop_all();
+	}
+	
+	//tocando o som
+	audio_play_sound(_sound, _priority, _repeat);
+}
+
+//função de efeitos
+function effect_on()
+{
+	//ativando ou desativando os efeitos
+	layer_enable_fx("fx_all", global.fx_enabler);
+	layer_enable_fx("fx_folhas", global.fx_enabler);
+	layer_enable_fx("inst_coletavel", global.fx_enabler);
+	
 }
 
 #endregion
