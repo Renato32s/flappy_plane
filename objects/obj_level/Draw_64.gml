@@ -11,7 +11,7 @@ draw_text(20, 20, "pontos : " + string_format(global.pontos, 1, 0));
 //draw_text(20, 50, global.lista_pontos[global.level-1]);
 
 //pegando o meio da tela
-var _meio_tela = window_get_width() / 2;
+var _meio_tela = (room_width / 2) * 1.8;
 //desenhando o level
 draw_sprite_ext(spr_level, global.level, _meio_tela, 30, 1.7, 1.7, 0, c_white, 1);
 
